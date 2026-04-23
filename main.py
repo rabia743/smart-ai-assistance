@@ -48,6 +48,7 @@ def processcommand(c):
 
 if __name__ == "__main__":
     speak("Initializing Jarvis")
+    # I used “Jarvis” just as an example name; you can use any name.
     time.sleep(1)
 
     while True:
