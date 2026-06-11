@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is a Python-based Voice Assistant that listens to user voice commands and performs automated tasks such as opening websites, playing music, and searching content online. It demonstrates practical implementation of AI and automation using Python.
+This project is a Python-based Voice Assistant that listens to user voice commands and performs automated tasks such as opening websites , playing music, and searching content online. It demonstrates practical implementation of AI and automation using Python.
 
 ## Features
 
