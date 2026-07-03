@@ -33,7 +33,7 @@ This project helps automate daily tasks using simple voice commands. It is a pra
 * PyAudio
 * Webbrowser module
 
-## How It Works
+## How It Works:
 
 1. The system listens for a wake word
 2. Converts voice into text using speech recognition
