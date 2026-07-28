@@ -58,4 +58,6 @@ python main.py
 
 This project is built for learning purposes and to demonstrate Python automation and AI fundamentals.
 
-" this is a project video the full project video is available on my linkedin profile"
+
+# this is a project video image the full project video is available on my linkedin profile
+<img width="960" height="504" alt="Image" src="https://github.com/user-attachments/assets/8791fc7a-250d-4bf0-88fc-0c909e5221da" />
