@@ -57,3 +57,5 @@ python main.py
 ## Note
 
 This project is built for learning purposes and to demonstrate Python automation and AI fundamentals.
+
+" this is a project video the full project video is available on my linkedin profile"
