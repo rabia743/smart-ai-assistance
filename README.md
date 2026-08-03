@@ -37,7 +37,7 @@ This project helps automate daily tasks using simple voice commands. It is a pra
 
 1. The system listens for a wake word
 2. Converts voice into text using speech recognition
-3. Processes the command
+3. Processes the commands
 4. Executes the required action (open website, play music, etc.)
 
 ## Installation
